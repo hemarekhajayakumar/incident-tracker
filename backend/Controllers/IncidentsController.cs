@@ -1,5 +1,6 @@
 using IncidentTracker.Api.Data;
 using IncidentTracker.Api.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
@@ -7,6 +8,7 @@ namespace IncidentTracker.Api.Controllers;
 
 [ApiController]
 [Route("api/incidents")]
+[Authorize]
 public class IncidentsController : ControllerBase
 {
     private readonly AppDbContext _db;
